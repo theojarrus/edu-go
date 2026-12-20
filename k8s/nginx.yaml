@@ -1,0 +1,12 @@
+controller:
+  enableCustomResources: false
+  telemetryReporting:
+    enable: false
+  service:
+    type: NodePort
+    httpPort:
+      nodePort: 30080
+  config:
+    entries:
+      access-log-off: "true"
+      worker-processes: "2"

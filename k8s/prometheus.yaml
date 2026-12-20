@@ -1,0 +1,36 @@
+prometheus-pushgateway:
+  enabled: false
+prometheus-node-exporter:
+  enabled: false
+configmapReload:
+  prometheus:
+    enabled: false
+server:
+  persistentVolume:
+    enabled: false
+  global:
+    scrape_interval: 5s
+    scrape_timeout: 4s
+    evaluation_interval: 5s
+  retention: 6h
+alertmanager:
+  persistence:
+    enabled: false
+  config:
+    route:
+      receiver: local
+      group_wait: 5s
+      group_interval: 1m
+      repeat_interval: 1h
+    receivers:
+      - name: local
+serverFiles:
+  alerting_rules.yml:
+    groups:
+      - name: streamgo
+        rules:
+          - alert: StreamAnomalies
+            expr: sum(increase(stream_anomalies_total[1m])) > 5
+            labels: {severity: warning}
+            annotations:
+              summary: "More than five anomalies per minute"

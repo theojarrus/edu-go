@@ -1,0 +1,72 @@
+apiVersion: v1
+kind: ConfigMap
+metadata: {name: streamgo}
+data:
+  REDIS_ADDR: redis-master:6379
+  GOMAXPROCS: "2"
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: streamgo
+spec:
+  replicas: 2
+  selector:
+    matchLabels: {app: streamgo}
+  template:
+    metadata:
+      labels: {app: streamgo}
+      annotations:
+        prometheus.io/scrape: "true"
+        prometheus.io/port: "8080"
+        prometheus.io/path: "/metrics"
+    spec:
+      automountServiceAccountToken: false
+      containers:
+        - name: api
+          image: streamgo:1
+          imagePullPolicy: IfNotPresent
+          ports: [{name: http, containerPort: 8080}]
+          envFrom:
+            - configMapRef: {name: streamgo}
+          resources:
+            requests: {cpu: 65m, memory: 24Mi}
+            limits: {cpu: 500m, memory: 96Mi}
+          securityContext:
+            allowPrivilegeEscalation: false
+            readOnlyRootFilesystem: true
+            runAsNonRoot: true
+            capabilities: {drop: ["ALL"]}
+          livenessProbe:
+            httpGet: {path: /health, port: http}
+            periodSeconds: 10
+          readinessProbe:
+            httpGet: {path: /ready, port: http}
+            periodSeconds: 2
+---
+apiVersion: v1
+kind: Service
+metadata: {name: streamgo}
+spec:
+  selector: {app: streamgo}
+  ports: [{port: 80, targetPort: http}]
+---
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata: {name: streamgo}
+spec:
+  ingressClassName: nginx
+  rules:
+    - host: streamgo.local
+      http:
+        paths:
+          - path: /analyze
+            pathType: Exact
+            backend: &api
+              service: {name: streamgo, port: {number: 80}}
+          - path: /metrics
+            pathType: Exact
+            backend: *api
+          - path: /summary
+            pathType: Exact
+            backend: *api

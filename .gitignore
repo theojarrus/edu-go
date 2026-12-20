@@ -1,0 +1,7 @@
+/streamgo
+/load
+/.lab/
+__pycache__/
+.venv/
+.DS_Store
+*.bundle

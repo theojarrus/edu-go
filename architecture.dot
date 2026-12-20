@@ -1,0 +1,19 @@
+digraph StreamGo {
+ graph [rankdir=LR, bgcolor="transparent", pad=0.1, nodesep=0.45, ranksep=0.5]
+ node [shape=box,style=filled,fontname="Arial",fontsize=17,margin="0.22,0.16",fillcolor="#e8eff6",color="#e8eff6",fontcolor="#102439"]
+ edge [color="#49627a",penwidth=1.6,arrowsize=0.8]
+ nginx [label="NGINX Ingress\nPOST /analyze"]
+ go [label="Go · 2–5 реплик\n16 горутин на под", fillcolor="#103049",color="#103049",fontcolor="#ffffff"]
+ redis [label="Redis\nОкно и кэш",fillcolor="#bcefe4",color="#bcefe4"]
+ hpa [label="HPA\nЦель CPU 70%"]
+ prom [label="Prometheus\nGET /metrics"]
+ graf [label="Grafana"]
+ alert [label="Alertmanager"]
+ {rank=same; nginx; hpa}
+ {rank=same; redis; prom}
+ nginx -> go -> redis [dir=both]
+ hpa -> go [style=dashed]
+ go -> prom
+ prom -> graf
+ prom -> alert
+}
