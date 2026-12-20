@@ -1,0 +1,13 @@
+$ go version && kind version && helm version --short
+go version go1.25.5 darwin/arm64
+kind v0.30.0 go1.25.5 darwin/arm64
+v3.18.6+gb76a950
+$ kubectl get nodes
+NAME                     STATUS   ROLES           AGE    VERSION
+streamgo-control-plane   Ready    control-plane   3m6s   v1.34.0
+$ docker image inspect streamgo:1 --format '{{.Size}} bytes'
+3644905 bytes
+$ wc -l main.go analytics.go
+     232 main.go
+      72 analytics.go
+     304 total

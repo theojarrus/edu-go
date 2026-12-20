@@ -1,0 +1,36 @@
+2026/12/20 16:43:53 [notice] 22#22: signal 1 (SIGHUP) received from 60, reconfiguring
+2026/12/20 16:43:53 [notice] 22#22: reconfiguring
+2026/12/20 16:43:53 [notice] 22#22: js vm init njs: 0000AAAB08DA7900
+2026/12/20 16:43:53 [notice] 22#22: using the "epoll" event method
+2026/12/20 16:43:53 [notice] 22#22: start worker processes
+2026/12/20 16:43:53 [notice] 22#22: start worker process 61
+2026/12/20 16:43:53 [notice] 22#22: start worker process 62
+2026/12/20 16:43:53 [notice] 58#58: gracefully shutting down
+2026/12/20 16:43:53 [notice] 57#57: gracefully shutting down
+2026/12/20 16:43:53 [notice] 58#58: exiting
+2026/12/20 16:43:53 [notice] 58#58: exit
+2026/12/20 16:43:53 [notice] 57#57: exiting
+2026/12/20 16:43:53 [notice] 57#57: exit
+2026/12/20 16:43:53 [notice] 22#22: signal 1 (SIGHUP) received from 64, reconfiguring
+2026/12/20 16:43:53 [notice] 22#22: reconfiguring
+2026/12/20 16:43:53 [notice] 22#22: js vm init njs: 0000AAAB08E3B100
+2026/12/20 16:43:53 [notice] 22#22: using the "epoll" event method
+2026/12/20 16:43:53 [notice] 22#22: start worker processes
+2026/12/20 16:43:53 [notice] 22#22: start worker process 65
+2026/12/20 16:43:53 [notice] 22#22: start worker process 66
+2026/12/20 16:43:53 [notice] 22#22: signal 17 (SIGCHLD) received from 57
+2026/12/20 16:43:53 [notice] 62#62: gracefully shutting down
+2026/12/20 16:43:53 [notice] 22#22: worker process 57 exited with code 0
+2026/12/20 16:43:53 [notice] 61#61: gracefully shutting down
+2026/12/20 16:43:53 [notice] 22#22: worker process 58 exited with code 0
+2026/12/20 16:43:53 [notice] 22#22: signal 29 (SIGIO) received
+2026/12/20 16:43:53 [notice] 61#61: exiting
+2026/12/20 16:43:53 [notice] 62#62: exiting
+2026/12/20 16:43:53 [notice] 62#62: exit
+2026/12/20 16:43:53 [notice] 61#61: exit
+2026/12/20 16:43:53 [notice] 22#22: signal 17 (SIGCHLD) received from 62
+2026/12/20 16:43:53 [notice] 22#22: worker process 62 exited with code 0
+2026/12/20 16:43:53 [notice] 22#22: signal 29 (SIGIO) received
+2026/12/20 16:43:53 [notice] 22#22: signal 17 (SIGCHLD) received from 61
+2026/12/20 16:43:53 [notice] 22#22: worker process 61 exited with code 0
+2026/12/20 16:43:53 [notice] 22#22: signal 29 (SIGIO) received

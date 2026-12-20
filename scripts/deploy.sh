@@ -9,7 +9,7 @@ if kind get clusters | grep -Fxq streamgo; then
   exit 1
 fi
 go test ./...
-GOOS=linux GOARCH="$(go env GOARCH)" CGO_ENABLED=0 go build -trimpath -ldflags="-s -w" -o streamgo .
+GOOS=linux GOARCH="$(go env GOARCH)" CGO_ENABLED=0 go build -buildvcs=false -trimpath -ldflags="-s -w" -o streamgo .
 docker build --provenance=false -t streamgo:1 .
 kind create cluster --name streamgo --image kindest/node:v1.34.0 --config k8s/kind.yaml --kubeconfig "$KUBECONFIG"
 kind load docker-image --name streamgo streamgo:1

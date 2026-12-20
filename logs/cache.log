@@ -1,0 +1,16 @@
+start=2026-12-20T16:44:00.173748Z path=/summary?cache=off target=150/s duration=8s
+HTTP 200=1200 errors=0 elapsed=8.000s goodput=150.00/s
+ms mean=2.083 p50=1.988 p95=3.374 p99=4.079 max=7.568
+error-free seconds=8/8 cache_hits=0
+start=2026-12-20T16:44:08.221462Z path=/summary?cache=on target=150/s duration=8s
+HTTP 200=1200 errors=0 elapsed=8.001s goodput=149.99/s
+ms mean=1.718 p50=1.587 p95=2.972 p99=3.892 max=6.235
+error-free seconds=8/8 cache_hits=1192
+start=2026-12-20T16:44:16.27215Z path=/summary?cache=on target=150/s duration=8s
+HTTP 200=1200 errors=0 elapsed=8.000s goodput=150.00/s
+ms mean=1.814 p50=1.677 p95=3.162 p99=4.485 max=10.446
+error-free seconds=8/8 cache_hits=1192
+start=2026-12-20T16:44:24.316842Z path=/summary?cache=off target=150/s duration=8s
+HTTP 200=1200 errors=0 elapsed=8.001s goodput=149.99/s
+ms mean=2.091 p50=1.986 p95=3.421 p99=4.273 max=6.592
+error-free seconds=8/8 cache_hits=0

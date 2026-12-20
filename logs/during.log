@@ -1,0 +1,11 @@
+NAME                                             READY   STATUS    RESTARTS   AGE
+edge-nginx-ingress-controller-59c5b65b67-86sdh   1/1     Running   0          4m35s
+grafana-5f577d8c8d-n2pbg                         1/1     Running   0          3m18s
+mon-alertmanager-0                               1/1     Running   0          4m35s
+mon-kube-state-metrics-574c44966b-mhxtd          1/1     Running   0          4m35s
+mon-prometheus-server-5959877f84-rj5bs           1/1     Running   0          4m35s
+redis-master-57858b57c8-nvm4b                    1/1     Running   0          4m35s
+streamgo-5bd5d864fc-fhvrb                        1/1     Running   0          2m51s
+streamgo-5bd5d864fc-fr2jn                        1/1     Running   0          2m5s
+streamgo-5bd5d864fc-fz744                        1/1     Running   0          2m5s
+streamgo-5bd5d864fc-ngx9m                        1/1     Running   0          2m52s

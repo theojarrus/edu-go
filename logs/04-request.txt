@@ -1,0 +1,10 @@
+$ curl -s -H 'Host: streamgo.local' 127.0.0.1:18080/analyze \
+  -d '{"timestamp":1797784711058,"cpu":35,"rps":800}' | python3 -m json.tool
+{
+    "samples": 50,
+    "ready": true,
+    "forecast": 496.85999999999996,
+    "sigma": 5.685103341189147,
+    "z": 53.32180996671075,
+    "anomaly": true
+}

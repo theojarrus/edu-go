@@ -1,0 +1,20 @@
+logger=grafana-apiserver t=2026-12-20T16:37:13.565664333Z level=info msg="Adding GroupVersion dashboard.grafana.app v0alpha1 to ResourceManager"
+logger=grafana-apiserver t=2026-12-20T16:37:13.565850417Z level=info msg="Adding GroupVersion dashboard.grafana.app v2beta1 to ResourceManager"
+logger=grafana-apiserver t=2026-12-20T16:37:13.56631175Z level=info msg="Adding GroupVersion dashboard.grafana.app v2alpha1 to ResourceManager"
+logger=grafana-apiserver t=2026-12-20T16:37:13.567159458Z level=info msg="Adding GroupVersion folder.grafana.app v1beta1 to ResourceManager"
+logger=grafana-apiserver t=2026-12-20T16:37:13.567892417Z level=info msg="Adding GroupVersion playlist.grafana.app v0alpha1 to ResourceManager"
+t=2026-12-20T16:37:13.567980417Z level=info caller=logger.go:214 time=2026-12-20T16:37:13.567967167Z msg="Installed APIs for app" app=playlist
+logger=grafana-apiserver t=2026-12-20T16:37:13.56813925Z level=info msg="Skipping API plugins.grafana.app/v0alpha1 because it has no resources."
+t=2026-12-20T16:37:13.568314458Z level=info caller=logger.go:214 time=2026-12-20T16:37:13.568256708Z msg="Installed APIs for app" app=plugins
+logger=plugins.update.checker t=2026-12-20T16:37:13.576467125Z level=info msg="Update check succeeded" duration=350.133583ms
+logger=app-registry t=2026-12-20T16:37:13.600410625Z level=info msg="app registry initialized"
+t=2026-12-20T16:37:13.601677625Z level=info caller=logger.go:214 time=2026-12-20T16:37:13.601675792Z msg="App initialized" app=playlist
+t=2026-12-20T16:37:13.601728833Z level=info caller=logger.go:214 time=2026-12-20T16:37:13.601727375Z msg="App initialized" app=plugins
+logger=provisioning.dashboard t=2026-12-20T16:37:13.655053334Z level=info msg="finished to provision dashboards"
+logger=infra.usagestats t=2026-12-20T16:37:49.23145867Z level=info msg="Usage stats are ready to report"
+logger=context userId=0 orgId=1 uname= t=2026-12-20T16:39:20.032999087Z level=info msg="Request Completed" method=GET path=/api/live/ws status=-1 remote_addr=127.0.0.1 time_ms=1 duration=1.540083ms size=0 referer= handler=/api/live/ws status_source=server
+logger=live t=2026-12-20T16:39:20.09479892Z level=info msg="Initialized channel handler" channel=grafana/dashboard/uid/traffic address=grafana/dashboard/uid/traffic
+logger=context userId=0 orgId=1 uname= t=2026-12-20T16:39:22.373763088Z level=info msg="Request Completed" method=GET path=/api/live/ws status=-1 remote_addr=127.0.0.1 time_ms=1 duration=1.251375ms size=0 referer= handler=/api/live/ws status_source=server
+logger=live t=2026-12-20T16:39:22.414172754Z level=info msg="Initialized channel handler" channel=grafana/dashboard/uid/scale address=grafana/dashboard/uid/scale
+logger=context userId=0 orgId=1 uname= t=2026-12-20T16:39:24.57502488Z level=info msg="Request Completed" method=GET path=/api/live/ws status=-1 remote_addr=127.0.0.1 time_ms=1 duration=1.110459ms size=0 referer= handler=/api/live/ws status_source=server
+logger=live t=2026-12-20T16:39:24.612966339Z level=info msg="Initialized channel handler" channel=grafana/dashboard/uid/alerts address=grafana/dashboard/uid/alerts

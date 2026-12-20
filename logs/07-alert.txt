@@ -1,0 +1,6 @@
+$ curl -s 127.0.0.1:19093/api/v2/alerts | python3 -m json.tool | grep -E 'summary|state|alertname|severity|updatedAt'
+            "summary": "More than five anomalies per minute"
+            "state": "active"
+        "updatedAt": "2026-12-20T16:38:00.130Z",
+            "alertname": "StreamAnomalies",
+            "severity": "warning"

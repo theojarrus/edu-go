@@ -1,0 +1,14 @@
+$ grep -h 'ms mean=' logs/cache.log logs/cache500.log
+ms mean=2.083 p50=1.988 p95=3.374 p99=4.079 max=7.568
+ms mean=1.718 p50=1.587 p95=2.972 p99=3.892 max=6.235
+ms mean=1.814 p50=1.677 p95=3.162 p99=4.485 max=10.446
+ms mean=2.091 p50=1.986 p95=3.421 p99=4.273 max=6.592
+ms mean=1.368 p50=1.319 p95=2.193 p99=2.750 max=6.910
+ms mean=0.994 p50=0.955 p95=1.522 p99=2.194 max=5.557
+ms mean=1.043 p50=1.001 p95=1.524 p99=2.157 max=5.896
+ms mean=1.274 p50=1.215 p95=1.843 p99=2.797 max=8.166
+$ grep -h 'cache_hits=' logs/cache.log logs/cache500.log | sort | uniq -c
+   4 error-free seconds=8/8 cache_hits=0
+   2 error-free seconds=8/8 cache_hits=1192
+   1 error-free seconds=8/8 cache_hits=3990
+   1 error-free seconds=8/8 cache_hits=3991

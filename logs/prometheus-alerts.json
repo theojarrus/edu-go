@@ -1,0 +1,1 @@
+{"status":"success","data":{"alerts":[{"labels":{"alertname":"StreamAnomalies","severity":"warning"},"annotations":{"summary":"More than five anomalies per minute"},"state":"firing","activeAt":"2026-12-20T16:36:55.127877279Z","value":"5.8905977035842156e+01"}]}}

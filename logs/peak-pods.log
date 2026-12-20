@@ -1,0 +1,6 @@
+NAME                        READY   STATUS    RESTARTS   AGE
+streamgo-5bd5d864fc-55xmh   1/1     Running   0          10s
+streamgo-5bd5d864fc-fhvrb   1/1     Running   0          6m26s
+streamgo-5bd5d864fc-fr2jn   1/1     Running   0          5m40s
+streamgo-5bd5d864fc-fz744   1/1     Running   0          5m40s
+streamgo-5bd5d864fc-ngx9m   1/1     Running   0          6m27s

@@ -1,0 +1,13 @@
+Release "edge" does not exist. Installing it now.
+NAME: edge
+LAST DEPLOYED: Sun Dec 20 19:35:52 2026
+NAMESPACE: default
+STATUS: deployed
+REVISION: 1
+TEST SUITE: None
+NOTES:
+NGINX Ingress Controller 5.1.1 has been installed.
+
+For release notes for this version please see: https://docs.nginx.com/nginx-ingress-controller/releases/
+
+Installation and upgrade instructions: https://docs.nginx.com/nginx-ingress-controller/installation/installing-nic/installation-with-helm/

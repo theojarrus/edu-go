@@ -1,0 +1,14 @@
+$ head -n 13 logs/pprof.log
+File: streamgo
+Build ID: 498e7990de087a1b13e44de37ccd89e52b27086c
+Type: cpu
+Time: 2026-12-20 19:38:00 MSK
+Duration: 25s, Total samples = 1.90s ( 7.60%)
+Showing nodes accounting for 1.13s, 59.47% of 1.90s total
+Showing top 15 nodes out of 338
+      flat  flat%   sum%        cum   cum%
+     0.63s 33.16% 33.16%      0.63s 33.16%  internal/runtime/syscall.Syscall6
+     0.23s 12.11% 45.26%      0.23s 12.11%  runtime.futex
+     0.04s  2.11% 47.37%      0.04s  2.11%  runtime.nanotime (inline)
+     0.03s  1.58% 48.95%      0.10s  5.26%  runtime.netpoll
+     0.03s  1.58% 50.53%      0.09s  4.74%  runtime.reentersyscall

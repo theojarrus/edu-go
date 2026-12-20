@@ -1,0 +1,11 @@
+$ kubectl get hpa
+NAME       REFERENCE             TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+streamgo   Deployment/streamgo   cpu: 123%/70%   2         5         4          72s
+$ kubectl get pods -l app=streamgo
+NAME                        READY   STATUS    RESTARTS   AGE
+streamgo-5bd5d864fc-fhvrb   1/1     Running   0          73s
+streamgo-5bd5d864fc-fr2jn   1/1     Running   0          27s
+streamgo-5bd5d864fc-fz744   1/1     Running   0          27s
+streamgo-5bd5d864fc-ngx9m   1/1     Running   0          74s
+$ kubectl describe hpa streamgo | grep 'New size' | cut -c73-
+  New size: 4; reason: cpu resource utilization (percentage of request) above target

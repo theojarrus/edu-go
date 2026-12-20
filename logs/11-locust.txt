@@ -1,0 +1,5 @@
+$ grep -E '^(Type|POST)' logs/locust.log | tr -s ' '
+Type Name # reqs # fails | Avg Min Max Med | req/s failures/s
+POST /analyze 28650 0(0.00%) | 8 4 42 8 | 500.72 0.00
+Type Name 50% 66% 75% 80% 90% 95% 98% 99% 99.9% 99.99% 100% # reqs
+POST /analyze 8 9 9 10 11 13 17 21 39 41 42 28650

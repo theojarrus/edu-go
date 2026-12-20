@@ -1,0 +1,27 @@
+time=2026-12-20T16:36:38.741Z level=INFO source=main.go:1545 msg="updated GOGC" old=100 new=75
+time=2026-12-20T16:36:38.741Z level=INFO source=main.go:677 msg="Leaving GOMAXPROCS=12: CPU quota undefined" component=automaxprocs
+time=2026-12-20T16:36:38.741Z level=INFO source=memlimit.go:198 msg="GOMEMLIMIT is updated" component=automemlimit package=github.com/KimMachineGun/automemlimit/memlimit GOMEMLIMIT=7395449241 previous=9223372036854775807
+time=2026-12-20T16:36:38.742Z level=INFO source=main.go:770 msg="Starting Prometheus Server" mode=server version="(version=3.6.0, branch=HEAD, revision=491734606591ef8c188f5489c70380805bc868c0)"
+time=2026-12-20T16:36:38.742Z level=INFO source=main.go:775 msg="operational information" build_context="(go=go1.24.7, platform=linux/arm64, user=root@bfdf1aa26e4d, date=20250921-19:54:18, tags=netgo,builtinassets)" host_details="(Linux 6.12.54-linuxkit #1 SMP Tue Nov  4 21:21:47 UTC 2025 aarch64 mon-prometheus-server-5959877f84-rj5bs (none))" fd_limits="(soft=1048576, hard=1048576)" vm_limits="(soft=unlimited, hard=unlimited)"
+time=2026-12-20T16:36:38.743Z level=INFO source=web.go:659 msg="Start listening for connections" component=web address=0.0.0.0:9090
+time=2026-12-20T16:36:38.744Z level=INFO source=main.go:1289 msg="Starting TSDB ..."
+time=2026-12-20T16:36:38.746Z level=INFO source=tls_config.go:347 msg="Listening on" component=web address=[::]:9090
+time=2026-12-20T16:36:38.746Z level=INFO source=tls_config.go:350 msg="TLS is disabled." component=web http2=false address=[::]:9090
+time=2026-12-20T16:36:38.748Z level=INFO source=head.go:667 msg="Replaying on-disk memory mappable chunks if any" component=tsdb
+time=2026-12-20T16:36:38.749Z level=INFO source=head.go:754 msg="On-disk memory mappable chunks replay completed" component=tsdb duration=17.083µs
+time=2026-12-20T16:36:38.749Z level=INFO source=head.go:762 msg="Replaying WAL, this may take a while" component=tsdb
+time=2026-12-20T16:36:38.749Z level=INFO source=head.go:835 msg="WAL segment loaded" component=tsdb segment=0 maxSegment=0 duration=332.833µs
+time=2026-12-20T16:36:38.749Z level=INFO source=head.go:872 msg="WAL replay completed" component=tsdb checkpoint_replay_duration=12.167µs wal_replay_duration=347.834µs wbl_replay_duration=84ns chunk_snapshot_load_duration=0s mmap_chunk_replay_duration=17.083µs total_replay_duration=387.75µs
+time=2026-12-20T16:36:38.750Z level=INFO source=main.go:1310 msg="filesystem information" fs_type=EXT4_SUPER_MAGIC
+time=2026-12-20T16:36:38.750Z level=INFO source=main.go:1313 msg="TSDB started"
+time=2026-12-20T16:36:38.750Z level=INFO source=main.go:1498 msg="Loading configuration file" filename=/etc/config/prometheus.yml
+time=2026-12-20T16:36:38.752Z level=INFO source=kubernetes.go:313 msg="Using pod service account via in-cluster config" component="discovery manager scrape" discovery=kubernetes config=kubernetes-apiservers
+time=2026-12-20T16:36:38.753Z level=INFO source=kubernetes.go:313 msg="Using pod service account via in-cluster config" component="discovery manager scrape" discovery=kubernetes config=kubernetes-nodes
+time=2026-12-20T16:36:38.753Z level=INFO source=kubernetes.go:313 msg="Using pod service account via in-cluster config" component="discovery manager scrape" discovery=kubernetes config=prometheus-pushgateway
+time=2026-12-20T16:36:38.753Z level=INFO source=kubernetes.go:313 msg="Using pod service account via in-cluster config" component="discovery manager scrape" discovery=kubernetes config=kubernetes-pods
+time=2026-12-20T16:36:38.753Z level=INFO source=kubernetes.go:313 msg="Using pod service account via in-cluster config" component="discovery manager notify" discovery=kubernetes config=config-0
+time=2026-12-20T16:36:38.753Z level=INFO source=main.go:1538 msg="Completed loading of configuration file" db_storage=750ns remote_storage=750ns web_handler=250ns query_engine=500ns scrape=524.792µs scrape_sd=1.339375ms notify=116.208µs notify_sd=94.25µs rules=179µs tracing=1.583µs filename=/etc/config/prometheus.yml totalDuration=3.121958ms
+time=2026-12-20T16:36:38.753Z level=INFO source=main.go:1274 msg="Server is ready to receive web requests."
+time=2026-12-20T16:36:38.754Z level=INFO source=manager.go:176 msg="Starting rule manager..." component="rule manager"
+time=2026-12-20T16:36:38.762Z level=INFO source=warnings.go:70 msg="v1 Endpoints is deprecated in v1.33+; use discovery.k8s.io/v1 EndpointSlice" component=k8s_client_runtime
+time=2026-12-20T16:36:38.764Z level=INFO source=warnings.go:70 msg="v1 Endpoints is deprecated in v1.33+; use discovery.k8s.io/v1 EndpointSlice" component=k8s_client_runtime

@@ -1,0 +1,4 @@
+LAST SEEN   TYPE      REASON                         OBJECT                             MESSAGE
+2m35s       Warning   FailedGetResourceMetric        horizontalpodautoscaler/streamgo   failed to get cpu utilization: unable to get metrics for resource cpu: no metrics returned from resource metrics API
+2m35s       Warning   FailedComputeMetricsReplicas   horizontalpodautoscaler/streamgo   invalid metrics (1 invalid out of 1), first error is: failed to get cpu resource metric value: failed to get cpu utilization: unable to get metrics for resource cpu: no metrics returned from resource metrics API
+2m5s        Normal    SuccessfulRescale              horizontalpodautoscaler/streamgo   New size: 4; reason: cpu resource utilization (percentage of request) above target

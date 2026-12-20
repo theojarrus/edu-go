@@ -1,0 +1,13 @@
+# simple-service.test
+ld: warning: '<tmp>/go-link-1554736181/000013.o' has malformed LC_DYSYMTAB, expected 98 undefined symbols to start at index 1626, found 95 undefined symbols starting at index 1626
+=== RUN   TestBoundary
+--- PASS: TestBoundary (0.00s)
+=== RUN   TestSynthetic
+    analytics_test.go:67: seed=42 N=10000 within10%=9895 (98.95%) MAE=12.735
+    analytics_test.go:68: TP=100 FP=294 TN=9606 FN=0 FPR=2.970%
+--- PASS: TestSynthetic (0.00s)
+=== RUN   TestInvalidJSON
+--- PASS: TestInvalidJSON (0.00s)
+PASS
+ok  	simple-service	1.388s
+?   	simple-service/cmd/load	[no test files]

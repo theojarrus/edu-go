@@ -1,0 +1,11 @@
+NAME                                             READY   STATUS    RESTARTS   AGE
+edge-nginx-ingress-controller-59c5b65b67-86sdh   1/1     Running   0          117s
+grafana-5f577d8c8d-n2pbg                         1/1     Running   0          40s
+mon-alertmanager-0                               1/1     Running   0          117s
+mon-kube-state-metrics-574c44966b-mhxtd          1/1     Running   0          117s
+mon-prometheus-server-5959877f84-rj5bs           1/1     Running   0          117s
+redis-master-57858b57c8-nvm4b                    1/1     Running   0          117s
+streamgo-5bd5d864fc-fhvrb                        1/1     Running   0          13s
+streamgo-5bd5d864fc-ngx9m                        1/1     Running   0          14s
+NAME       REFERENCE             TARGETS              MINPODS   MAXPODS   REPLICAS   AGE
+streamgo   Deployment/streamgo   cpu: <unknown>/70%   2         5         0          12s

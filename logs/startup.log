@@ -1,0 +1,18 @@
+2026/12/20 16:36:15 listening :8080 workers=16 window=50 redis=redis-master:6379
+redis: 2026/12/20 16:36:15 pool.go:419: redis: connection pool: failed to dial after 5 attempts: dial tcp 10.96.129.138:6379: connect: connection refused
+redis: 2026/12/20 16:36:21 pool.go:419: redis: connection pool: failed to dial after 4 attempts: dial tcp 10.96.129.138:6379: i/o timeout
+redis: 2026/12/20 16:36:23 pool.go:419: redis: connection pool: failed to dial after 3 attempts: dial tcp 10.96.129.138:6379: i/o timeout
+redis: 2026/12/20 16:36:25 pool.go:419: redis: connection pool: failed to dial after 3 attempts: dial tcp 10.96.129.138:6379: i/o timeout
+redis: 2026/12/20 16:36:27 pool.go:419: redis: connection pool: failed to dial after 3 attempts: dial tcp 10.96.129.138:6379: i/o timeout
+redis: 2026/12/20 16:36:29 pool.go:419: redis: connection pool: failed to dial after 3 attempts: dial tcp 10.96.129.138:6379: i/o timeout
+redis: 2026/12/20 16:36:31 pool.go:419: redis: connection pool: failed to dial after 3 attempts: dial tcp 10.96.129.138:6379: i/o timeout
+redis: 2026/12/20 16:36:33 pool.go:419: redis: connection pool: failed to dial after 3 attempts: dial tcp 10.96.129.138:6379: i/o timeout
+2026/12/20 16:36:15 listening :8080 workers=16 window=50 redis=redis-master:6379
+redis: 2026/12/20 16:36:15 pool.go:419: redis: connection pool: failed to dial after 5 attempts: dial tcp 10.96.129.138:6379: connect: connection refused
+redis: 2026/12/20 16:36:21 pool.go:419: redis: connection pool: failed to dial after 4 attempts: dial tcp 10.96.129.138:6379: i/o timeout
+redis: 2026/12/20 16:36:23 pool.go:419: redis: connection pool: failed to dial after 3 attempts: dial tcp 10.96.129.138:6379: i/o timeout
+redis: 2026/12/20 16:36:25 pool.go:419: redis: connection pool: failed to dial after 3 attempts: dial tcp 10.96.129.138:6379: i/o timeout
+redis: 2026/12/20 16:36:27 pool.go:419: redis: connection pool: failed to dial after 3 attempts: dial tcp 10.96.129.138:6379: i/o timeout
+redis: 2026/12/20 16:36:29 pool.go:419: redis: connection pool: failed to dial after 3 attempts: dial tcp 10.96.129.138:6379: i/o timeout
+redis: 2026/12/20 16:36:31 pool.go:419: redis: connection pool: failed to dial after 3 attempts: dial tcp 10.96.129.138:6379: i/o timeout
+redis: 2026/12/20 16:36:33 pool.go:419: redis: connection pool: failed to dial after 3 attempts: dial tcp 10.96.129.138:6379: i/o timeout

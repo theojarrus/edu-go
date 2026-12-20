@@ -1,0 +1,10 @@
+{
+  "ready": "kube_deployment_status_replicas_ready{deployment=\"streamgo\",namespace=\"default\"}",
+  "throughput": "sum(rate(stream_events_total[20s]))",
+  "p95_ms": "1000*histogram_quantile(0.95,sum by(le)(rate(stream_duration_seconds_bucket[20s])))",
+  "cpu_m": "1000*sum(rate(process_cpu_seconds_total{app=\"streamgo\"}[30s]))",
+  "anomalies_min": "sum(increase(stream_anomalies_total[1m]))",
+  "anomaly_pct": "100*sum(rate(stream_anomalies_total[30s]))/sum(rate(stream_scored_total[30s]))",
+  "firing": "ALERTS{alertname=\"StreamAnomalies\",alertstate=\"firing\"}",
+  "errors": "sum(stream_errors_total)"
+}

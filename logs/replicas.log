@@ -1,0 +1,281 @@
+16:38:08
+streamgo   Deployment/streamgo   cpu: 56%/70%   2     5     2     31s
+streamgo-5bd5d864fc-fhvrb   4m    4Mi   
+streamgo-5bd5d864fc-ngx9m   37m   8Mi   
+16:38:17
+streamgo   Deployment/streamgo   cpu: 56%/70%   2     5     2     40s
+streamgo-5bd5d864fc-fhvrb   72m   8Mi    
+streamgo-5bd5d864fc-ngx9m   85m   10Mi   
+16:38:26
+streamgo   Deployment/streamgo   cpu: 120%/70%   2     5     2     49s
+streamgo-5bd5d864fc-fhvrb   72m   8Mi    
+streamgo-5bd5d864fc-ngx9m   85m   10Mi   
+16:38:35
+streamgo   Deployment/streamgo   cpu: 120%/70%   2     5     2     58s
+streamgo-5bd5d864fc-fhvrb   82m   8Mi   
+streamgo-5bd5d864fc-ngx9m   79m   8Mi   
+16:38:45
+streamgo   Deployment/streamgo   cpu: 123%/70%   2     5     4     68s
+streamgo-5bd5d864fc-fhvrb   52m   8Mi    
+streamgo-5bd5d864fc-fr2jn   41m   10Mi   
+streamgo-5bd5d864fc-fz744   44m   8Mi    
+streamgo-5bd5d864fc-ngx9m   79m   8Mi    
+16:38:54
+streamgo   Deployment/streamgo   cpu: 83%/70%   2     5     4     77s
+streamgo-5bd5d864fc-fhvrb   52m   8Mi    
+streamgo-5bd5d864fc-fr2jn   41m   10Mi   
+streamgo-5bd5d864fc-fz744   44m   8Mi    
+streamgo-5bd5d864fc-ngx9m   79m   8Mi    
+16:39:03
+streamgo   Deployment/streamgo   cpu: 83%/70%   2     5     4     86s
+streamgo-5bd5d864fc-fhvrb   44m   8Mi    
+streamgo-5bd5d864fc-fr2jn   45m   10Mi   
+streamgo-5bd5d864fc-fz744   44m   8Mi    
+streamgo-5bd5d864fc-ngx9m   43m   8Mi    
+16:39:12
+streamgo   Deployment/streamgo   cpu: 67%/70%   2     5     4     95s
+streamgo-5bd5d864fc-fhvrb   44m   8Mi    
+streamgo-5bd5d864fc-fr2jn   45m   10Mi   
+streamgo-5bd5d864fc-fz744   44m   8Mi    
+streamgo-5bd5d864fc-ngx9m   43m   8Mi    
+16:39:21
+streamgo   Deployment/streamgo   cpu: 67%/70%   2     5     4     104s
+streamgo-5bd5d864fc-fhvrb   48m   8Mi    
+streamgo-5bd5d864fc-fr2jn   39m   10Mi   
+streamgo-5bd5d864fc-fz744   43m   10Mi   
+streamgo-5bd5d864fc-ngx9m   43m   8Mi    
+16:39:30
+streamgo   Deployment/streamgo   cpu: 66%/70%   2     5     4     114s
+streamgo-5bd5d864fc-fhvrb   42m   9Mi    
+streamgo-5bd5d864fc-fr2jn   42m   10Mi   
+streamgo-5bd5d864fc-fz744   41m   10Mi   
+streamgo-5bd5d864fc-ngx9m   41m   9Mi    
+16:39:40
+streamgo   Deployment/streamgo   cpu: 63%/70%   2     5     4     2m3s
+streamgo-5bd5d864fc-fhvrb   42m   9Mi    
+streamgo-5bd5d864fc-fr2jn   42m   10Mi   
+streamgo-5bd5d864fc-fz744   41m   10Mi   
+streamgo-5bd5d864fc-ngx9m   41m   9Mi    
+16:39:49
+streamgo   Deployment/streamgo   cpu: 63%/70%   2     5     4     2m12s
+streamgo-5bd5d864fc-fhvrb   42m   9Mi    
+streamgo-5bd5d864fc-fr2jn   40m   10Mi   
+streamgo-5bd5d864fc-fz744   38m   10Mi   
+streamgo-5bd5d864fc-ngx9m   40m   9Mi    
+16:39:58
+streamgo   Deployment/streamgo   cpu: 61%/70%   2     5     4     2m21s
+streamgo-5bd5d864fc-fhvrb   40m   8Mi    
+streamgo-5bd5d864fc-fr2jn   40m   10Mi   
+streamgo-5bd5d864fc-fz744   39m   10Mi   
+streamgo-5bd5d864fc-ngx9m   40m   8Mi    
+16:40:07
+streamgo   Deployment/streamgo   cpu: 61%/70%   2     5     4     2m30s
+streamgo-5bd5d864fc-fhvrb   40m   8Mi    
+streamgo-5bd5d864fc-fr2jn   40m   10Mi   
+streamgo-5bd5d864fc-fz744   39m   10Mi   
+streamgo-5bd5d864fc-ngx9m   40m   8Mi    
+16:40:16
+streamgo   Deployment/streamgo   cpu: 61%/70%   2     5     4     2m40s
+streamgo-5bd5d864fc-fhvrb   42m   8Mi    
+streamgo-5bd5d864fc-fr2jn   41m   10Mi   
+streamgo-5bd5d864fc-fz744   41m   10Mi   
+streamgo-5bd5d864fc-ngx9m   41m   9Mi    
+16:40:26
+streamgo   Deployment/streamgo   cpu: 63%/70%   2     5     4     2m49s
+streamgo-5bd5d864fc-fhvrb   42m   8Mi    
+streamgo-5bd5d864fc-fr2jn   41m   10Mi   
+streamgo-5bd5d864fc-fz744   41m   10Mi   
+streamgo-5bd5d864fc-ngx9m   41m   9Mi    
+16:40:35
+streamgo   Deployment/streamgo   cpu: 63%/70%   2     5     4     2m58s
+streamgo-5bd5d864fc-fhvrb   45m   8Mi    
+streamgo-5bd5d864fc-fr2jn   43m   10Mi   
+streamgo-5bd5d864fc-fz744   43m   10Mi   
+streamgo-5bd5d864fc-ngx9m   43m   8Mi    
+16:40:44
+streamgo   Deployment/streamgo   cpu: 66%/70%   2     5     4     3m7s
+streamgo-5bd5d864fc-fhvrb   42m   9Mi    
+streamgo-5bd5d864fc-fr2jn   43m   10Mi   
+streamgo-5bd5d864fc-fz744   42m   10Mi   
+streamgo-5bd5d864fc-ngx9m   40m   9Mi    
+16:40:53
+streamgo   Deployment/streamgo   cpu: 64%/70%   2     5     4     3m16s
+streamgo-5bd5d864fc-fhvrb   42m   9Mi    
+streamgo-5bd5d864fc-fr2jn   43m   10Mi   
+streamgo-5bd5d864fc-fz744   42m   10Mi   
+streamgo-5bd5d864fc-ngx9m   40m   9Mi    
+16:41:02
+streamgo   Deployment/streamgo   cpu: 64%/70%   2     5     4     3m26s
+streamgo-5bd5d864fc-fhvrb   42m   9Mi    
+streamgo-5bd5d864fc-fr2jn   42m   10Mi   
+streamgo-5bd5d864fc-fz744   43m   10Mi   
+streamgo-5bd5d864fc-ngx9m   40m   9Mi    
+16:41:12
+streamgo   Deployment/streamgo   cpu: 64%/70%   2     5     4     3m35s
+streamgo-5bd5d864fc-fhvrb   42m   9Mi    
+streamgo-5bd5d864fc-fr2jn   42m   10Mi   
+streamgo-5bd5d864fc-fz744   43m   10Mi   
+streamgo-5bd5d864fc-ngx9m   40m   9Mi    
+16:41:21
+streamgo   Deployment/streamgo   cpu: 64%/70%   2     5     4     3m44s
+streamgo-5bd5d864fc-fhvrb   45m   8Mi    
+streamgo-5bd5d864fc-fr2jn   45m   10Mi   
+streamgo-5bd5d864fc-fz744   44m   10Mi   
+streamgo-5bd5d864fc-ngx9m   44m   10Mi   
+16:41:30
+streamgo   Deployment/streamgo   cpu: 68%/70%   2     5     4     3m53s
+streamgo-5bd5d864fc-fhvrb   45m   9Mi    
+streamgo-5bd5d864fc-fr2jn   45m   10Mi   
+streamgo-5bd5d864fc-fz744   45m   10Mi   
+streamgo-5bd5d864fc-ngx9m   44m   10Mi   
+16:41:39
+streamgo   Deployment/streamgo   cpu: 68%/70%   2     5     4     4m2s
+streamgo-5bd5d864fc-fhvrb   45m   9Mi    
+streamgo-5bd5d864fc-fr2jn   45m   10Mi   
+streamgo-5bd5d864fc-fz744   45m   10Mi   
+streamgo-5bd5d864fc-ngx9m   44m   10Mi   
+16:41:48
+streamgo   Deployment/streamgo   cpu: 68%/70%   2     5     4     4m12s
+streamgo-5bd5d864fc-fhvrb   45m   9Mi    
+streamgo-5bd5d864fc-fr2jn   43m   10Mi   
+streamgo-5bd5d864fc-fz744   43m   11Mi   
+streamgo-5bd5d864fc-ngx9m   44m   9Mi    
+16:41:58
+streamgo   Deployment/streamgo   cpu: 67%/70%   2     5     4     4m21s
+streamgo-5bd5d864fc-fhvrb   45m   9Mi    
+streamgo-5bd5d864fc-fr2jn   43m   10Mi   
+streamgo-5bd5d864fc-fz744   43m   11Mi   
+streamgo-5bd5d864fc-ngx9m   44m   9Mi    
+16:42:07
+streamgo   Deployment/streamgo   cpu: 67%/70%   2     5     4     4m30s
+streamgo-5bd5d864fc-fhvrb   44m   8Mi    
+streamgo-5bd5d864fc-fr2jn   43m   10Mi   
+streamgo-5bd5d864fc-fz744   45m   10Mi   
+streamgo-5bd5d864fc-ngx9m   43m   9Mi    
+16:42:16
+streamgo   Deployment/streamgo   cpu: 67%/70%   2     5     4     4m39s
+streamgo-5bd5d864fc-fhvrb   44m   8Mi    
+streamgo-5bd5d864fc-fr2jn   44m   10Mi   
+streamgo-5bd5d864fc-fz744   47m   10Mi   
+streamgo-5bd5d864fc-ngx9m   44m   8Mi    
+16:42:25
+streamgo   Deployment/streamgo   cpu: 68%/70%   2     5     4     4m48s
+streamgo-5bd5d864fc-fhvrb   44m   8Mi    
+streamgo-5bd5d864fc-fr2jn   44m   10Mi   
+streamgo-5bd5d864fc-fz744   47m   10Mi   
+streamgo-5bd5d864fc-ngx9m   44m   8Mi    
+16:42:34
+streamgo   Deployment/streamgo   cpu: 68%/70%   2     5     4     4m58s
+streamgo-5bd5d864fc-fhvrb   45m   8Mi    
+streamgo-5bd5d864fc-fr2jn   44m   10Mi   
+streamgo-5bd5d864fc-fz744   45m   10Mi   
+streamgo-5bd5d864fc-ngx9m   41m   8Mi    
+16:42:44
+streamgo   Deployment/streamgo   cpu: 67%/70%   2     5     4     5m7s
+streamgo-5bd5d864fc-fhvrb   43m   8Mi    
+streamgo-5bd5d864fc-fr2jn   44m   10Mi   
+streamgo-5bd5d864fc-fz744   45m   10Mi   
+streamgo-5bd5d864fc-ngx9m   42m   9Mi    
+16:42:53
+streamgo   Deployment/streamgo   cpu: 66%/70%   2     5     4     5m16s
+streamgo-5bd5d864fc-fhvrb   43m   8Mi    
+streamgo-5bd5d864fc-fr2jn   44m   10Mi   
+streamgo-5bd5d864fc-fz744   45m   10Mi   
+streamgo-5bd5d864fc-ngx9m   42m   9Mi    
+16:43:02
+streamgo   Deployment/streamgo   cpu: 66%/70%   2     5     4     5m25s
+streamgo-5bd5d864fc-fhvrb   34m   8Mi    
+streamgo-5bd5d864fc-fr2jn   43m   10Mi   
+streamgo-5bd5d864fc-fz744   29m   11Mi   
+streamgo-5bd5d864fc-ngx9m   42m   8Mi    
+16:43:11
+streamgo   Deployment/streamgo   cpu: 56%/70%   2     5     4     5m34s
+streamgo-5bd5d864fc-fhvrb   34m   8Mi    
+streamgo-5bd5d864fc-fr2jn   43m   10Mi   
+streamgo-5bd5d864fc-fz744   29m   11Mi   
+streamgo-5bd5d864fc-ngx9m   42m   8Mi    
+16:43:20
+streamgo   Deployment/streamgo   cpu: 56%/70%   2     5     4     5m43s
+streamgo-5bd5d864fc-fhvrb   27m   9Mi    
+streamgo-5bd5d864fc-fr2jn   21m   10Mi   
+streamgo-5bd5d864fc-fz744   34m   10Mi   
+streamgo-5bd5d864fc-ngx9m   16m   9Mi    
+16:43:30
+streamgo   Deployment/streamgo   cpu: 37%/70%   2     5     4     5m53s
+streamgo-5bd5d864fc-fhvrb   51m   9Mi    
+streamgo-5bd5d864fc-fr2jn   48m   10Mi   
+streamgo-5bd5d864fc-fz744   52m   11Mi   
+streamgo-5bd5d864fc-ngx9m   49m   8Mi    
+16:43:39
+streamgo   Deployment/streamgo   cpu: 76%/70%   2     5     4     6m2s
+streamgo-5bd5d864fc-fhvrb   51m   9Mi    
+streamgo-5bd5d864fc-fr2jn   48m   10Mi   
+streamgo-5bd5d864fc-fz744   52m   11Mi   
+streamgo-5bd5d864fc-ngx9m   49m   8Mi    
+16:43:48
+streamgo   Deployment/streamgo   cpu: 76%/70%   2     5     4     6m11s
+streamgo-5bd5d864fc-fhvrb   51m   9Mi    
+streamgo-5bd5d864fc-fr2jn   50m   10Mi   
+streamgo-5bd5d864fc-fz744   51m   10Mi   
+streamgo-5bd5d864fc-ngx9m   53m   9Mi    
+16:43:57
+streamgo   Deployment/streamgo   cpu: 78%/70%   2     5     4     6m20s
+streamgo-5bd5d864fc-fhvrb   51m   9Mi    
+streamgo-5bd5d864fc-fr2jn   50m   10Mi   
+streamgo-5bd5d864fc-fz744   51m   10Mi   
+streamgo-5bd5d864fc-ngx9m   53m   9Mi    
+16:44:06
+streamgo   Deployment/streamgo   cpu: 78%/70%   2     5     4     6m29s
+streamgo-5bd5d864fc-fhvrb   61m   9Mi    
+streamgo-5bd5d864fc-fr2jn   62m   11Mi   
+streamgo-5bd5d864fc-fz744   64m   11Mi   
+streamgo-5bd5d864fc-ngx9m   64m   9Mi    
+16:44:15
+streamgo   Deployment/streamgo   cpu: 96%/70%   2     5     5     6m38s
+streamgo-5bd5d864fc-55xmh   28m   9Mi    
+streamgo-5bd5d864fc-fhvrb   42m   8Mi    
+streamgo-5bd5d864fc-fr2jn   41m   11Mi   
+streamgo-5bd5d864fc-fz744   44m   11Mi   
+streamgo-5bd5d864fc-ngx9m   37m   9Mi    
+16:44:25
+streamgo   Deployment/streamgo   cpu: 59%/70%   2     5     5     6m48s
+streamgo-5bd5d864fc-55xmh   28m   9Mi    
+streamgo-5bd5d864fc-fhvrb   42m   8Mi    
+streamgo-5bd5d864fc-fr2jn   41m   11Mi   
+streamgo-5bd5d864fc-fz744   44m   11Mi   
+streamgo-5bd5d864fc-ngx9m   37m   9Mi    
+16:44:34
+streamgo   Deployment/streamgo   cpu: 59%/70%   2     5     5     6m57s
+streamgo-5bd5d864fc-55xmh   20m   9Mi    
+streamgo-5bd5d864fc-fhvrb   22m   9Mi    
+streamgo-5bd5d864fc-fr2jn   19m   11Mi   
+streamgo-5bd5d864fc-fz744   21m   12Mi   
+streamgo-5bd5d864fc-ngx9m   20m   10Mi   
+16:44:43
+streamgo   Deployment/streamgo   cpu: 31%/70%   2     5     5     7m6s
+streamgo-5bd5d864fc-55xmh   34m   9Mi    
+streamgo-5bd5d864fc-fhvrb   25m   9Mi    
+streamgo-5bd5d864fc-fr2jn   31m   11Mi   
+streamgo-5bd5d864fc-fz744   30m   10Mi   
+streamgo-5bd5d864fc-ngx9m   31m   9Mi    
+16:44:52
+streamgo   Deployment/streamgo   cpu: 31%/70%   2     5     5     7m15s
+streamgo-5bd5d864fc-55xmh   34m   9Mi    
+streamgo-5bd5d864fc-fhvrb   25m   9Mi    
+streamgo-5bd5d864fc-fr2jn   31m   11Mi   
+streamgo-5bd5d864fc-fz744   30m   10Mi   
+streamgo-5bd5d864fc-ngx9m   31m   9Mi    
+16:45:01
+streamgo   Deployment/streamgo   cpu: 46%/70%   2     5     5     7m24s
+streamgo-5bd5d864fc-55xmh   46m   9Mi    
+streamgo-5bd5d864fc-fhvrb   45m   9Mi    
+streamgo-5bd5d864fc-fr2jn   44m   11Mi   
+streamgo-5bd5d864fc-fz744   44m   11Mi   
+streamgo-5bd5d864fc-ngx9m   46m   9Mi    
+16:45:10
+streamgo   Deployment/streamgo   cpu: 69%/70%   2     5     5     7m34s
+streamgo-5bd5d864fc-55xmh   46m   9Mi    
+streamgo-5bd5d864fc-fhvrb   45m   9Mi    
+streamgo-5bd5d864fc-fr2jn   44m   11Mi   
+streamgo-5bd5d864fc-fz744   44m   11Mi   
+streamgo-5bd5d864fc-ngx9m   46m   9Mi    

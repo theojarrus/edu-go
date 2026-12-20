@@ -1,0 +1,7 @@
+$ kubectl exec deploy/redis-master -- redis-cli CONFIG GET maxmemory-policy
+maxmemory-policy
+volatile-lru
+$ kubectl exec deploy/redis-master -- redis-cli LLEN stream:rps
+4096
+$ curl -s -H 'Host: streamgo.local' 127.0.0.1:18080/summary
+{"count":4096,"mean":497.406005859375,"p95":504,"max":800}

@@ -1,0 +1,4 @@
+start=2026-12-20T16:43:00.029126Z path=/analyze target=1300/s duration=60s
+HTTP 200=77998 errors=2 elapsed=60.000s goodput=1299.97/s
+ms mean=1.142 p50=0.509 p95=1.484 p99=11.638 max=183.301
+error-free seconds=59/60 cache_hits=0
